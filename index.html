@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christine JoyRebosit | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#020617;
+  --card:rgba(3,12,26,.75);
+  --text:#e5e7eb;
+  --primary:#00ff4c;
+  --secondary:#00ff4c;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:linear-gradient(135deg,#020617,#00ff4c,#020617);
+  color:var(--text);
+  line-height:1.7;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+  background:rgba(2,6,23,.85);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--primary);
+}
+
+.nav-container{
+  max-width:1000px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+}
+
+.logo{
+  color:var(--primary);
+  font-weight:700;
+  font-size:1.3rem;
+  text-shadow:0 0 10px var(--primary);
+}
+
+.nav-links a{
+  color:var(--text);
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+  position:relative;
+}
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  width:0;
+  height:2px;
+  left:0;
+  bottom:-5px;
+  background:var(--primary);
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:var(--primary);
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+  max-width:1000px;
+  margin:120px auto 40px;
+}
+
+/* HEADER */
+header{
+  background:radial-gradient(circle at top,#0f172a,#020617);
+  border:1px solid var(--primary);
+  box-shadow:0 0 30px #00ff4c;
+  padding:70px 30px;
+  text-align:center;
+  border-radius:18px;
+}
+
+header h1{
+  font-size:3rem;
+  text-shadow:0 0 15px var(--primary);
+}
+
+header p{
+  color:var(--primary);
+  margin-top:10px;
+}
+
+/* SECTION */
+section{
+  margin-top:40px;
+  padding:40px;
+  background:var(--card);
+  border-radius:18px;
+  border:1px solid var(--primary);
+  box-shadow:0 0 20px #00ff4c;
+}
+
+h2{
+  font-size:1.9rem;
+  margin-bottom:25px;
+  color:var(--primary);
+  border-left:4px solid var(--primary);
+  padding-left:12px;
+}
+
+/* SKILLS GRID */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.skill-card{
+  background:#020617;
+  border:1px solid var(--primary);
+  border-radius:14px;
+  padding:20px;
+  box-shadow:0 0 15px #00ff4c;
+}
+
+.skill-card h3{
+  color:var(--primary);
+  margin-bottom:10px;
+}
+
+/* LIST */
+ul{
+  list-style:none;
+}
+
+ul li{
+  margin-bottom:10px;
+  padding-left:25px;
+  position:relative;
+}
+
+ul li::before{
+  content:"✔";
+  position:absolute;
+  left:0;
+  color:var(--primary);
+}
+
+/* CONTACT */
+.contact a{
+  color:var(--secondary);
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  font-size:.9rem;
+  color:var(--primary);
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CHRISTINE</div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#career">Career</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container" id="home">
+
+<header>
+  <h1>Christine Joy Rebosit</h1>
+  <p>Bachelor of Science in Information Technology • 3rd Year</p>
+</header>
+
+<section>
+  <h2>🚀 Career Objective</h2>
+  <p>
+    To pursue a career in Information Technology where I can develop my technical expertise, adapt to emerging technologies, and contribute innovative solution
+  </p>
+</section>
+
+<section id="skills">
+  <h2>💡 Technical Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      
+      <p>HTML5, CSS3 & Responsive Design
+ Computer Hardware & Software Knowledge
+Logical Thinking & Problem Solving</p>
+    </div>
+    
+</section>
+
+<section id="projects">
+  <h2>📂 Projects</h2>
+  <p><strong>Personal Portfolio Website</strong></p>
+ <p><strong>Police Information Management System</strong></p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>📬 Contact</h2>
+  <ul>
+    <li>Email: <a href="christinejoyrebusit3@gmail.com">christinejoyrebusit3@gmail.com</a></li>
+    <li>GitHub: <a href="https://github.com/christinejoyrebusit3-max" target="_blank">github.com/christinejoyrebusit3-max</a></li>
+    <li>Phone: +63 9387619578</li>
+  </ul>
+</section>
+
+<footer>
+  © 2026 Christine Joy Rebosit • Portfolio
+</footer>
+
+</div>
+
+</body>
+</html>
+
